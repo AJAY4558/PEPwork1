@@ -1,0 +1,8 @@
+> Implement restful apis using express js
+> perform crud operations without a database
+> use fs module for file handling
+
+>> Student fields
+- id,name,email,course
+>> API endpoints
+- post/students,get/students,get/students/:id,put/students/:id,delete/students/:id
